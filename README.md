@@ -4,7 +4,7 @@
 I'm Tauseef. I'm an engineer, and I like making games and tools. I've worked on things with millions of MAUs, like a [rich-text editor](https://www.tripoto.com/), a [photo editor](https://www.polarr.com/), RAG pipelines at [Paradigm](https://www.paradigm.xyz) and [Acely](https://acely.ai).
 
 #### Experiments
-- [Boxe](https://afloat.boats/boxe) - Box-drawing
+- [Delaware](https://afloat.boats/delaware) - Text editor
 - [Glyf](https://afloat.boats/glyf) | [Lava](https://afloat.boats/lava) - SDFs
 - [Flashlight](https://afloat.boats/flash) - Roguelike-ish
 - [Crayon](https://afloat.boats/crayon) - A WebGPU drawing app
